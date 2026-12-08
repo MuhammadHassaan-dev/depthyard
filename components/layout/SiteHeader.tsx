@@ -20,6 +20,7 @@ const links = [
   { href: "/gravel-calculator", label: "Gravel", match: ["/gravel-calculator"] },
   { href: "/mulch-calculator", label: "Mulch", match: ["/mulch-calculator"] },
   { href: "/paint-calculator", label: "Paint", match: ["/paint-calculator"] },
+  { href: "/guides", label: "Guides", match: ["/guides"] },
 ] as const;
 
 export function SiteHeader() {

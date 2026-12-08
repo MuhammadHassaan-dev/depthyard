@@ -10,6 +10,11 @@ export const site = {
   description:
     "Planning quantities for concrete, gravel, mulch, and paint. Type a size and read cubic yards, bags, tons, or gallons.",
   contactEmail: "contact@depthyard.com",
+  /** The person who writes and maintains the site, shown on About, guides, and the footer. */
+  author: {
+    name: "Muhammad Hassaan",
+    url: "https://www.linkedin.com/in/muhammad-hassaan-15b400181/",
+  },
   /**
    * Replace this with a real mailing address before launch.
    * An empty list keeps the contact page from inventing a street.
@@ -27,6 +32,7 @@ export const publicPaths = [
   "/gravel-calculator",
   "/mulch-calculator",
   "/paint-calculator",
+  "/guides",
   "/about",
   "/privacy",
   "/terms",

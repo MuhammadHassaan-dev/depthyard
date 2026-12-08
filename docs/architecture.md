@@ -441,3 +441,7 @@ They must lock:
 ## What this site will not do
 
 It will not show a dollar amount. It will not round an order up to a quarter yard and call that the supplier's rule. It will not publish one URL per city. It will not scrape another calculator for its yields. It will not share a navigation or a domain with Basefigure.
+
+### Guides
+
+`/guides` lists written articles from `content/guides.ts`, each at `/guides/[slug]`. A guide answers the question behind a calculator (how thick, how deep), cites outside sources in a Sources section, and computes every figure it prints with the same functions as the tools. Guides carry an author byline and `Article` JSON-LD naming `site.author`. `tests/guides.test.ts` holds each to at least 400 words, one outside source, and links that resolve. Publish them a week or two apart rather than in batches.

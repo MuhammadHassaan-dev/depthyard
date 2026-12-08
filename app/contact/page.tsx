@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: `Contact — ${site.name}`,
-  description: `Contact the publisher of ${site.name}. Email is listed here, and a mailing address is shown once it is confirmed.`,
+  description: `Contact ${site.author.name}, who runs ${site.name}, about a correction, a default, or a size you would like worked out.`,
   path: "/contact",
 });
 
@@ -15,7 +15,7 @@ export default function ContactPage() {
     <TrustPage
       path="/contact"
       title="Contact"
-      lede="Write to the publisher about a default, a correction, or the pages themselves."
+      lede={`${site.name} is run by ${site.author.name}. Write about a correction, a default, or a size you would like worked out.`}
     >
       <p>
         Email{" "}
@@ -34,7 +34,8 @@ export default function ContactPage() {
         </address>
       ) : (
         <p>
-          A mailing address will be listed here when the publisher confirms one. Until then, email is the contact. Do not treat a missing street as a reason to invent one.
+          Email is the best way to reach me. Corrections to a default or a worked example are read and fixed, and the
+          page notes the date it was checked.
         </p>
       )}
     </TrustPage>

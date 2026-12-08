@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { guides } from "@/content/guides";
 import { sizePages } from "@/content/sizes";
 import { publicPaths, site } from "@/lib/site";
 
@@ -19,5 +20,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...pages, ...sizes];
+  const articles: MetadataRoute.Sitemap = guides.map((guide) => ({
+    url: new URL(guide.path, site.url).toString(),
+    lastModified: guide.updated,
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
+
+  return [...pages, ...sizes, ...articles];
 }

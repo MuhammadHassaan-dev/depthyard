@@ -3,6 +3,7 @@ import { MaterialArt, type Material } from "@/components/visual/MaterialArt";
 import { site } from "@/lib/site";
 
 const links = [
+  { href: "/guides", label: "Guides" },
   { href: "/about", label: "About" },
   { href: "/privacy", label: "Privacy" },
   { href: "/terms", label: "Terms" },
@@ -17,6 +18,13 @@ export function SiteFooter() {
           <p className="font-serif text-2xl text-ink">{site.name}</p>
           <p className="mt-2 max-w-[42ch] text-sm leading-6 text-muted">
             These figures are planning quantities, not a contractor’s order.
+          </p>
+          <p className="mt-2 max-w-[42ch] text-sm leading-6 text-muted">
+            Built and maintained by{" "}
+            <a href={site.author.url} rel="author" className="text-ink underline underline-offset-4">
+              {site.author.name}
+            </a>
+            .
           </p>
           <p className="mt-2 max-w-[42ch] text-sm leading-6 text-muted">
             Sister site:{" "}
